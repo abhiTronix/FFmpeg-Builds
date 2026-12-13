@@ -1,5 +1,8 @@
 # Custom FFmpeg Static Auto-Builds
 
+> [!WARNING]
+> **Deprecated.** These builds are no longer updated (last: 2024-09-25). [vidgear](https://github.com/abhiTronix/vidgear) v0.4.0+ and [deffcode](https://github.com/abhiTronix/deffcode) v0.3.1+ no longer download FFmpeg on Windows. Install FFmpeg with winget (`winget install Gyan.FFmpeg`), Chocolatey or Scoop, or pass `custom_ffmpeg`. Existing releases stay available for older versions. See [vidgear#479](https://github.com/abhiTronix/vidgear/issues/479) and [deffcode#98](https://github.com/abhiTronix/deffcode/issues/98).
+
 This Repository is built by slightly modifying code provided by https://github.com/BtbN/FFmpeg-Builds to meet our needs. All rights and licenses are reserved to their respective owners.
 
 ## Auto-Builds
